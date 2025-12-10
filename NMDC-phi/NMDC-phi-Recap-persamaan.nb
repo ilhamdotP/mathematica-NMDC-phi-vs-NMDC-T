@@ -1,0 +1,3799 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 10.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[    128653,       3791]
+NotebookOptionsPosition[    125348,       3719]
+NotebookOutlinePosition[    125802,       3737]
+CellTagsIndexPosition[    125759,       3734]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Hasil NMDC-phi (tanpa ekspansi)", "Title",
+ CellChangeTimes->{{3.959201380212553*^9, 3.9592013922914486`*^9}, {
+  3.9592041767344513`*^9, 3.9592041812051783`*^9}, {3.9672636517391434`*^9, 
+  3.9672636538993745`*^9}, {3.9672636928182874`*^9, 3.96726369361951*^9}, {
+  3.967263865885454*^9, 
+  3.967263871010129*^9}},ExpressionUUID->"3b635fd6-1833-4530-871d-\
+08d8ccb82374"],
+
+Cell[BoxData[{
+ RowBox[{"\[Kappa]", "\[Equal]", 
+  FractionBox["1", 
+   RowBox[{"16", " ", "\[Pi]", " ", "G"}]], "\[Equal]", 
+  FractionBox["1", 
+   RowBox[{"2", 
+    SuperscriptBox["\[Kappa]Kevin", "2"]}]]}], "\[IndentingNewLine]", 
+ RowBox[{"\[Kappa]Kevin", "\[Rule]", 
+  FractionBox["1", 
+   SqrtBox[
+    RowBox[{"2", " ", "\[Kappa]"}]]]}]}], "Input",
+ CellChangeTimes->{{3.9592291223825316`*^9, 3.9592291305566196`*^9}, {
+  3.959229201936173*^9, 3.9592292166400323`*^9}, {3.9636983625687914`*^9, 
+  3.9636984247303247`*^9}},ExpressionUUID->"01d474e3-267c-4ac5-86ea-\
+9e02db894e49"],
+
+Cell[CellGroupData[{
+
+Cell["Kasus \[Rho][r]", "Subchapter",
+ CellChangeTimes->{{3.9592041866200476`*^9, 
+  3.959204203759466*^9}},ExpressionUUID->"3570b690-eaf8-44eb-b634-\
+d974b6065ff7"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["B",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`B,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}]]}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"3", " ", 
+            SuperscriptBox[
+             InterpretationBox[
+              StyleBox["Q",
+               ShowAutoStyles->False,
+               AutoSpacing->False],
+              $CellContext`Q,
+              Editable->False], "2"], " ", 
+            InterpretationBox[
+             StyleBox["\[Eta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Eta],
+             Editable->False]}], "-", 
+           RowBox[{"2", " ", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["A",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`A,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], "+", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["B",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`B,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}]}], ")"}]}]], " ", 
+            InterpretationBox[
+             StyleBox["\[Kappa]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Kappa],
+             Editable->False]}]}], ")"}]}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["A",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`A,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], "+", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}], ")"}]}]], " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["P",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`P,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}], " ", 
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "2"]}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["A",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`A,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], "+", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "2"], " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["\[Rho]",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`\[Rho],
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", 
+        InterpretationBox[
+         StyleBox["r",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`r[],
+         Editable->False], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox[
+            InterpretationBox[
+             StyleBox["Q",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`Q,
+             Editable->False], "2"], " ", 
+           InterpretationBox[
+            StyleBox["\[Eta]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Eta],
+            Editable->False]}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["A",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`A,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}], "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["B",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`B,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}], ")"}]}]], " ", 
+           InterpretationBox[
+            StyleBox["\[Kappa]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Kappa],
+            Editable->False]}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["A",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`A,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}], "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["B",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`B,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}], ")"}]}]], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           SuperscriptBox[
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "2"]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["A",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`A,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["B",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`B,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}]}]]}], 
+      RowBox[{"2", " ", 
+       InterpretationBox[
+        StyleBox["r",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`r[],
+        Editable->False]}]]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["P",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`P,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     RowBox[{"-", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           InterpretationBox[
+            StyleBox["P",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`P,
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}], "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Rho]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Rho],
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}]}], ")"}], " ", 
+        RowBox[{
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["A",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`A,
+           Editable->False], "\[Prime]",
+          MultilineFunction->None], "[", 
+         InterpretationBox[
+          StyleBox["r",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`r[],
+          Editable->False], "]"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["F",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`F,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["A",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`A,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}]}]], " ", 
+       SqrtBox[
+        RowBox[{
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{
+               InterpretationBox[
+                StyleBox["B",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`B,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}]}]]}], ")"}], " ", 
+          SuperscriptBox[
+           InterpretationBox[
+            StyleBox["Q",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`Q,
+            Editable->False], "2"], " ", 
+          InterpretationBox[
+           StyleBox["\[Eta]",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`\[Eta],
+           Editable->False]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{
+               InterpretationBox[
+                StyleBox["A",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`A,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}], "+", 
+              RowBox[{
+               InterpretationBox[
+                StyleBox["B",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`B,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}]}], ")"}]}]], " ", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["P",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`P,
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}], " ", 
+          SuperscriptBox[
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "2"]}]}]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox[
+        InterpretationBox[
+         StyleBox["\[Eta]",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`\[Eta],
+         Editable->False]]}]]}]}], "}"}], "/.", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"r", "[", "]"}], "->", "r"}], "}"}]}]], "Input",
+ CellChangeTimes->{{3.9592269926058855`*^9, 3.959226993926047*^9}, {
+  3.967263954911457*^9, 3.967264001518236*^9}, {3.967787652795383*^9, 
+  3.967787658681484*^9}},
+ CellLabel->"In[5]:=",ExpressionUUID->"cf4cede4-2157-4bfb-b930-57513587efb2"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"3", " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}], 
+         ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"P", "[", "r", "]"}]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"\[Rho]", "[", "r", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "r", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+         "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "r", "]"}]}]]}], 
+     RowBox[{"2", " ", "r"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{"-", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"P", "[", "r", "]"}], "+", 
+         RowBox[{"\[Rho]", "[", "r", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "r", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{3.9677876632857065`*^9},
+ CellLabel->"Out[5]=",ExpressionUUID->"634d1601-1016-4306-b120-a4248ba2412d"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Kasus \[Rho][P]", "Subchapter",
+ CellChangeTimes->{{3.9592041866200476`*^9, 
+  3.959204192161148*^9}},ExpressionUUID->"e02fc085-103c-4e30-8439-\
+68a163682168"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["B",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`B,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}]]}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"3", " ", 
+            SuperscriptBox[
+             InterpretationBox[
+              StyleBox["Q",
+               ShowAutoStyles->False,
+               AutoSpacing->False],
+              $CellContext`Q,
+              Editable->False], "2"], " ", 
+            InterpretationBox[
+             StyleBox["\[Eta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Eta],
+             Editable->False]}], "-", 
+           RowBox[{"2", " ", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["A",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`A,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], "+", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["B",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`B,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}]}], ")"}]}]], " ", 
+            InterpretationBox[
+             StyleBox["\[Kappa]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Kappa],
+             Editable->False]}]}], ")"}]}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["A",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`A,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], "+", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}], ")"}]}]], " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["P",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`P,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}], " ", 
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "2"]}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["A",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`A,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], "+", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["B",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`B,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "2"], " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["\[Rho]",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`\[Rho],
+           Editable->False], "[", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["P",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`P,
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}], "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", 
+        InterpretationBox[
+         StyleBox["r",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`r[],
+         Editable->False], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox[
+            InterpretationBox[
+             StyleBox["Q",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`Q,
+             Editable->False], "2"], " ", 
+           InterpretationBox[
+            StyleBox["\[Eta]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Eta],
+            Editable->False]}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["A",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`A,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}], "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["B",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`B,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}], ")"}]}]], " ", 
+           InterpretationBox[
+            StyleBox["\[Kappa]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Kappa],
+            Editable->False]}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["A",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`A,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}], "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["B",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`B,
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}], ")"}]}]], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           SuperscriptBox[
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "2"]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["A",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`A,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["B",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`B,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}]}]]}], 
+      RowBox[{"2", " ", 
+       InterpretationBox[
+        StyleBox["r",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`r[],
+        Editable->False]}]]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["P",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`P,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     RowBox[{"-", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           InterpretationBox[
+            StyleBox["P",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`P,
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}], "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Rho]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Rho],
+            Editable->False], "[", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], "]"}]}], ")"}], " ", 
+        RowBox[{
+         SuperscriptBox[
+          InterpretationBox[
+           StyleBox["A",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`A,
+           Editable->False], "\[Prime]",
+          MultilineFunction->None], "[", 
+         InterpretationBox[
+          StyleBox["r",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`r[],
+          Editable->False], "]"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       InterpretationBox[
+        StyleBox["F",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`F,
+        Editable->False], "\[Prime]",
+       MultilineFunction->None], "[", 
+      InterpretationBox[
+       StyleBox["r",
+        ShowAutoStyles->False,
+        AutoSpacing->False],
+       $CellContext`r[],
+       Editable->False], "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{
+          InterpretationBox[
+           StyleBox["A",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`A,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["r",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`r[],
+           Editable->False], "]"}]}]], " ", 
+       SqrtBox[
+        RowBox[{
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{
+               InterpretationBox[
+                StyleBox["B",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`B,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}]}]]}], ")"}], " ", 
+          SuperscriptBox[
+           InterpretationBox[
+            StyleBox["Q",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`Q,
+            Editable->False], "2"], " ", 
+          InterpretationBox[
+           StyleBox["\[Eta]",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`\[Eta],
+           Editable->False]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{
+               InterpretationBox[
+                StyleBox["A",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`A,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}], "+", 
+              RowBox[{
+               InterpretationBox[
+                StyleBox["B",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`B,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}]}], ")"}]}]], " ", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["P",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`P,
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}], " ", 
+          SuperscriptBox[
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "2"]}]}]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox[
+        InterpretationBox[
+         StyleBox["\[Eta]",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`\[Eta],
+         Editable->False]]}]]}]}], "}"}], "/.", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"r", "[", "]"}], "->", "r"}], "}"}]}]], "Input",
+ CellChangeTimes->{{3.95920133242677*^9, 3.9592013620624957`*^9}, {
+  3.967264030019529*^9, 3.967264065109133*^9}, {3.9677876723783855`*^9, 
+  3.9677876764297075`*^9}},
+ CellLabel->"In[6]:=",ExpressionUUID->"997178b8-2953-451a-9111-35fd5556950d"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"3", " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}], 
+         ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"P", "[", "r", "]"}]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"\[Rho]", "[", 
+         RowBox[{"P", "[", "r", "]"}], "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "r", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+         "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "r", "]"}]}]]}], 
+     RowBox[{"2", " ", "r"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{"-", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"P", "[", "r", "]"}], "+", 
+         RowBox[{"\[Rho]", "[", 
+          RowBox[{"P", "[", "r", "]"}], "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "r", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{3.9677876776174316`*^9},
+ CellLabel->"Out[6]=",ExpressionUUID->"3a12b321-af85-4ac3-aefc-385270cdbdcd"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Incompressible fluid", "Subchapter",
+ CellChangeTimes->{{3.9592046035825415`*^9, 
+  3.9592046097456517`*^9}},ExpressionUUID->"669e2d35-1b7a-4ae5-9bbc-\
+4cc39b1e8bfb"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       SuperscriptBox["B", "\[Prime]",
+        MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"3", " ", 
+             SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+            RowBox[{"2", " ", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"A", "[", "r", "]"}], "+", 
+                 RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+             "\[Kappa]"}]}], ")"}]}], "+", 
+         RowBox[{"6", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          RowBox[{"(", 
+           RowBox[{"1", "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"\[Rho]", "[", "r", "]"}]}]}], ")"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"2", " ", "r", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            RowBox[{"-", "6"}], " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+           RowBox[{"4", " ", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "r", "]"}], "+", 
+                RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+           "+", 
+           RowBox[{
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "r", "]"}], "+", 
+                RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+            SuperscriptBox["r", "2"], " ", 
+            RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox["A", "\[Prime]",
+        MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+      FractionBox[
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"B", "[", "r", "]"}]}]]}], 
+       RowBox[{"2", " ", "r"}]]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox["P", "\[Prime]",
+        MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"-", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"P", "[", "r", "]"}], "+", 
+           RowBox[{"\[Rho]", "[", "r", "]"}]}], ")"}], " ", 
+         RowBox[{
+          SuperscriptBox["A", "\[Prime]",
+           MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox["F", "\[Prime]",
+        MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"-", 
+          RowBox[{"A", "[", "r", "]"}]}]], " ", 
+        SqrtBox[
+         RowBox[{
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["r", "2"], " ", 
+           RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+       RowBox[{
+        SqrtBox["2"], " ", 
+        SqrtBox["\[Eta]"]}]]}]}], "}"}], "/.", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       InterpretationBox[
+        StyleBox["\[Rho]",
+         ShowAutoStyles->False,
+         AutoSpacing->False],
+        $CellContext`\[Rho],
+        Editable->False], "[", "r", "]"}], "\[Rule]", " ", "\[Rho]0"}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        InterpretationBox[
+         StyleBox["\[Rho]",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`\[Rho],
+         Editable->False], "'"}], "[", "r", "]"}], "\[Rule]", "0"}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        InterpretationBox[
+         StyleBox["\[Rho]",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`\[Rho],
+         Editable->False], "''"}], "[", "r", "]"}], "\[Rule]", "0"}]}], 
+    "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"temp", "=", "%"}]}], "Input",
+ CellChangeTimes->{{3.959204788924986*^9, 3.959204797835291*^9}, {
+   3.959204844008668*^9, 3.9592048531439037`*^9}, 3.9592270405624385`*^9, {
+   3.959229876106891*^9, 3.95922987728683*^9}, {3.967264090718466*^9, 
+   3.9672641342914257`*^9}, {3.9672642188840895`*^9, 
+   3.9672642481543727`*^9}, {3.9677876937511215`*^9, 3.967787736104457*^9}},
+ CellLabel->"In[9]:=",ExpressionUUID->"f6a36df2-71c4-498c-960c-11e14cae9aa6"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"3", " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}], 
+         ")"}]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["r", "2"], " ", "\[Rho]0"}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"P", "[", "r", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "r", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+         "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "r", "]"}]}]]}], 
+     RowBox[{"2", " ", "r"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{"-", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"\[Rho]0", "+", 
+         RowBox[{"P", "[", "r", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "r", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{3.967264135037078*^9, 3.967264422957244*^9, 
+  3.967787695554241*^9, 3.967787737393852*^9},
+ CellLabel->"Out[10]=",ExpressionUUID->"55a6b742-da26-44c1-adca-c2a452cad104"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Tolman VII", "Subchapter",
+ CellChangeTimes->{{3.959204613638546*^9, 
+  3.959204617753619*^9}},ExpressionUUID->"002f3d88-c8fb-42ca-83d3-\
+dd587a278e48"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["B", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"3", " ", 
+              SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+             RowBox[{"2", " ", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"(", 
+                 RowBox[{
+                  RowBox[{"A", "[", "r", "]"}], "+", 
+                  RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+              "\[Kappa]"}]}], ")"}]}], "+", 
+          RowBox[{"6", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["r", "2"], " ", 
+           RowBox[{"P", "[", "r", "]"}]}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["r", "2"], " ", 
+           RowBox[{"\[Rho]", "[", "r", "]"}]}]}], ")"}], "/", 
+        RowBox[{"(", 
+         RowBox[{"2", " ", "r", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             RowBox[{"-", "6"}], " ", 
+             SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+            RowBox[{"4", " ", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"A", "[", "r", "]"}], "+", 
+                 RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+            "+", 
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"A", "[", "r", "]"}], "+", 
+                 RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+             SuperscriptBox["r", "2"], " ", 
+             RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+       FractionBox[
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"B", "[", "r", "]"}]}]]}], 
+        RowBox[{"2", " ", "r"}]]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["P", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+       RowBox[{"-", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"P", "[", "r", "]"}], "+", 
+            RowBox[{"\[Rho]", "[", "r", "]"}]}], ")"}], " ", 
+          RowBox[{
+           SuperscriptBox["A", "\[Prime]",
+            MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["F", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"-", 
+           RowBox[{"A", "[", "r", "]"}]}]], " ", 
+         SqrtBox[
+          RowBox[{
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+           RowBox[{
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "r", "]"}], "+", 
+                RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+            SuperscriptBox["r", "2"], " ", 
+            RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+        RowBox[{
+         SqrtBox["2"], " ", 
+         SqrtBox["\[Eta]"]}]]}]}], "}"}], "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        InterpretationBox[
+         StyleBox["\[Rho]",
+          ShowAutoStyles->False,
+          AutoSpacing->False],
+         $CellContext`\[Rho],
+         Editable->False], "[", "r", "]"}], "\[Rule]", " ", 
+       RowBox[{"\[Rho]0", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"r", "/", "R"}], ")"}], "2"]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         InterpretationBox[
+          StyleBox["\[Rho]",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`\[Rho],
+          Editable->False], "'"}], "[", "r", "]"}], "\[Rule]", " ", 
+       RowBox[{"D", "[", 
+        RowBox[{
+         RowBox[{"\[Rho]0", 
+          RowBox[{"(", 
+           RowBox[{"1", "-", 
+            SuperscriptBox[
+             RowBox[{"(", 
+              RowBox[{"r", "/", "R"}], ")"}], "2"]}], ")"}]}], ",", "r"}], 
+        "]"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         InterpretationBox[
+          StyleBox["\[Rho]",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`\[Rho],
+          Editable->False], "''"}], "[", "r", "]"}], "\[Rule]", " ", 
+       RowBox[{"D", "[", 
+        RowBox[{
+         RowBox[{"\[Rho]0", 
+          RowBox[{"(", 
+           RowBox[{"1", "-", 
+            SuperscriptBox[
+             RowBox[{"(", 
+              RowBox[{"r", "/", "R"}], ")"}], "2"]}], ")"}]}], ",", "r", ",", 
+         "r"}], "]"}]}]}], "}"}]}], "//", "Simplify"}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"temp", "=", "%"}]}], "Input",
+ CellChangeTimes->{{3.9592046224996834`*^9, 3.9592047362119656`*^9}, {
+  3.9592270995932355`*^9, 3.9592271285257535`*^9}, {3.967264148454302*^9, 
+  3.967264205298631*^9}, {3.9677877472040358`*^9, 3.9677877631904793`*^9}, {
+  3.967788074265204*^9, 3.967788081700331*^9}},
+ CellLabel->"In[33]:=",ExpressionUUID->"2566a179-4711-46f1-93e3-312a3c7b42e5"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"3", " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}], 
+         ")"}]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", 
+          FractionBox[
+           SuperscriptBox["r", "2"], 
+           SuperscriptBox["R", "2"]]}], ")"}], " ", "\[Rho]0"}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "r", "]"}], "+", 
+            RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["r", "2"], " ", 
+        RowBox[{"P", "[", "r", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "r", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+         "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "r", "]"}]}]]}], 
+     RowBox[{"2", " ", "r"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    RowBox[{"-", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"\[Rho]0", "-", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["r", "2"], " ", "\[Rho]0"}], 
+          SuperscriptBox["R", "2"]], "+", 
+         RowBox[{"P", "[", "r", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "r", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.959204698033073*^9, 3.959204739415135*^9, {3.9592271116682606`*^9, 
+   3.9592271306589413`*^9}, {3.9672641627829375`*^9, 3.9672641746931763`*^9}, 
+   3.9672642063229337`*^9, 3.9677877751258864`*^9, 3.9677880893779955`*^9},
+ CellLabel->"Out[34]=",ExpressionUUID->"b563ffaf-391c-4f83-9c9f-5afbc5acdada"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Rescaling", "Title",
+ CellChangeTimes->{{3.9593910299177485`*^9, 3.959391031648967*^9}, {
+  3.9600004856315403`*^9, 
+  3.9600004921317873`*^9}},ExpressionUUID->"fc6320af-30d8-42d8-a998-\
+cc5a84e9ec0e"],
+
+Cell[CellGroupData[{
+
+Cell["Tolman VII", "Chapter",
+ CellChangeTimes->{{3.9600004949835157`*^9, 
+  3.9600004994215775`*^9}},ExpressionUUID->"3c5ea03c-c5d4-4add-8413-\
+ea1f2c291b32"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["B", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"3", " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+           RowBox[{"2", " ", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "r", "]"}], "+", 
+                RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}],
+           ")"}]}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", 
+           FractionBox[
+            SuperscriptBox["r", "2"], 
+            SuperscriptBox["R", "2"]]}], ")"}], " ", "\[Rho]0"}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", "r", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+          "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["r", "2"], " ", 
+           RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["A", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{"B", "[", "r", "]"}]}]]}], 
+      RowBox[{"2", " ", "r"}]]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["P", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     RowBox[{"-", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"\[Rho]0", "-", 
+          FractionBox[
+           RowBox[{
+            SuperscriptBox["r", "2"], " ", "\[Rho]0"}], 
+           SuperscriptBox["R", "2"]], "+", 
+          RowBox[{"P", "[", "r", "]"}]}], ")"}], " ", 
+        RowBox[{
+         SuperscriptBox["A", "\[Prime]",
+          MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["F", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{"A", "[", "r", "]"}]}]], " ", 
+       SqrtBox[
+        RowBox[{
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox["\[Eta]"]}]]}]}], "}"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"B", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"B", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{"A", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"A", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{"P", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"P", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"B", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"B", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"A", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"A", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"P", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"F", "'"}], "[", "r", "]"}], "->", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{"r", "\[Rule]", 
+     RowBox[{"R", " ", "\[Xi]"}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"%", "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"\[Rho]", "[", "r", "]"}], "\[Rule]", 
+       RowBox[{"\[Rho]", "[", "\[Xi]", "]"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "'"}], "[", "r", "]"}], "->", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["\[Rho]", "\[Prime]",
+          MultilineFunction->None], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "''"}], "[", "r", "]"}], "\[Rule]", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"\[Rho]", "''"}], "[", "\[Xi]", "]"}], "/", 
+        SuperscriptBox["R", "2"]}]}]}], "}"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"%", "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"\[Rho]", "[", "\[Xi]", "]"}], "\[Rule]", 
+       RowBox[{"\[Rho]0", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", 
+          SuperscriptBox["\[Xi]", "2"]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "'"}], "[", "\[Xi]", "]"}], "\[Rule]", 
+       RowBox[{"\[Rho]0", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "2"}], "\[Xi]"}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "''"}], "[", "\[Xi]", "]"}], "\[Rule]", 
+       RowBox[{"\[Rho]0", 
+        RowBox[{"(", 
+         RowBox[{"-", "2"}], ")"}]}]}]}], "}"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"P", "[", "\[Xi]", "]"}], "\[Rule]", " ", 
+      RowBox[{
+       RowBox[{"P", "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], " ", ",", 
+     RowBox[{"\[Rho]0", "\[Rule]", " ", 
+      RowBox[{"\[Rho]0", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], ",", 
+     RowBox[{"\[Zeta]", "\[Rule]", 
+      RowBox[{"\[Zeta]", " ", 
+       RowBox[{
+        SuperscriptBox["R", "5"], "/", "Ms"}]}]}], ",", 
+     RowBox[{"\[Eta]", "\[Rule]", 
+      RowBox[{"\[Eta]", " ", 
+       RowBox[{
+        SuperscriptBox["R", "7"], "/", "Ms"}]}]}], ",", 
+     RowBox[{"Q", "->", 
+      RowBox[{"Q", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "4"]}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], "->", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], ",", 
+     RowBox[{"\[Kappa]", "\[Rule]", 
+      RowBox[{"\[Kappa]", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", "R"}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], "\[Rule]", " ", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}]}], " ", "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"Collect", "[", 
+  RowBox[{"%", ",", 
+   RowBox[{"{", 
+    RowBox[{"\[Alpha]", ",", "\[Beta]"}], "}"}], ",", "Simplify"}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"(*", " ", 
+   RowBox[{",", 
+    RowBox[{"\[Alpha]", "\[Rule]", 
+     RowBox[{"\[Alpha]", " ", 
+      SuperscriptBox["R", "2"]}]}], ",", 
+    RowBox[{"\[Beta]", "\[Rule]", 
+     RowBox[{"\[Beta]", " ", 
+      RowBox[{
+       SuperscriptBox["R", "7"], "/", "Ms"}]}]}]}], " ", "*)"}]}]}], "Input",
+ CellChangeTimes->{{3.9593910424443855`*^9, 3.959391165462514*^9}, {
+   3.959391200244124*^9, 3.959391264004555*^9}, {3.95939131201035*^9, 
+   3.9593913276896944`*^9}, {3.959391369118552*^9, 3.959391415627438*^9}, {
+   3.9593915163390274`*^9, 3.959391545820467*^9}, {3.959391634660669*^9, 
+   3.959391634941812*^9}, {3.9593921081158695`*^9, 3.9593921136830373`*^9}, {
+   3.9593921858810873`*^9, 3.959392191872757*^9}, 3.9593922258840413`*^9, {
+   3.9593943805315094`*^9, 3.9593943967028213`*^9}, {3.959394482421432*^9, 
+   3.959394543647668*^9}, {3.959394705606102*^9, 3.9593947320430145`*^9}, {
+   3.9593947933679986`*^9, 3.959394807297892*^9}, {3.959394913626238*^9, 
+   3.9593949156712837`*^9}, {3.959394984108502*^9, 3.9593949909262433`*^9}, 
+   3.967266928686532*^9, 3.9672670542366347`*^9, {3.967267088482318*^9, 
+   3.9672670890748014`*^9}, {3.9672671602193174`*^9, 3.967267237372384*^9}, {
+   3.96726731492951*^9, 3.9672673182778115`*^9}, {3.9672675484215584`*^9, 
+   3.967267651262744*^9}, {3.967270966236844*^9, 3.967270986160891*^9}, {
+   3.9677877897613115`*^9, 3.967787842885822*^9}, 3.967787885323216*^9, 
+   3.9677881096964517`*^9},
+ CellLabel->"In[35]:=",ExpressionUUID->"985b1087-c9ef-4047-8c98-fec833cd516f"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "\[Prime]",
+       MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"6", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "4"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           "\[Kappa]"}], "-", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}]}], 
+         ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["\[Xi]", "2"], " ", 
+        RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "R", " ", "\[Xi]", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", "\[Kappa]"}],
+          "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["\[Xi]", "2"], " ", 
+          RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "\[Prime]",
+       MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+     RowBox[{"2", " ", "R", " ", "\[Xi]"}]]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"Ms", " ", 
+      RowBox[{
+       SuperscriptBox["P", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+     SuperscriptBox["R", "4"]], "\[Rule]", 
+    FractionBox[
+     RowBox[{"Ms", " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}], "-", 
+        RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+      RowBox[{
+       SuperscriptBox["A", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+     SuperscriptBox["R", "4"]]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"Ms", " ", 
+      RowBox[{
+       SuperscriptBox["F", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+     SuperscriptBox["R", "4"]], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+      SqrtBox[
+       FractionBox[
+        RowBox[{"Ms", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+           RowBox[{
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+            SuperscriptBox["\[Xi]", "2"], " ", 
+            RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], "R"]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox[
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["R", "7"], " ", "\[Eta]"}], "Ms"]]}]]}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{
+  3.959394545172209*^9, 3.959394733328659*^9, 3.959394794238188*^9, 
+   3.9593949181929665`*^9, 3.959394992451277*^9, 3.959395645269286*^9, 
+   3.9672669308061085`*^9, {3.9672670365272803`*^9, 3.967267056207766*^9}, 
+   3.967267109013439*^9, 3.967267192622292*^9, 3.967267245254629*^9, 
+   3.9672673266247473`*^9, 3.9672675509658484`*^9, 3.9672676340118523`*^9, 
+   3.967267670714788*^9, 3.967270987842723*^9, 3.967787907053611*^9, 
+   3.967788119145202*^9},
+ CellLabel->"Out[41]=",ExpressionUUID->"9f5368c0-15c9-473c-af70-a8a4f16964eb"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"func", "[", 
+   RowBox[{"R_", ",", "Ms_"}], "]"}], ":=", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"6", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            RowBox[{"-", "4"}], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            "\[Kappa]"}], "-", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{"1", "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            SuperscriptBox["\[Xi]", "2"], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}]}], 
+          ")"}]}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["\[Xi]", "2"], " ", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", "R", " ", "\[Xi]", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+           "\[Kappa]"}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", 
+           RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+      RowBox[{"2", " ", "R", " ", "\[Xi]"}]]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{
+        SuperscriptBox["P", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]], "\[Rule]", 
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}], "-", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{
+        SuperscriptBox["F", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+       SqrtBox[
+        FractionBox[
+         RowBox[{"Ms", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"-", "1"}], "+", 
+               SuperscriptBox["\[ExponentialE]", 
+                RowBox[{"2", " ", 
+                 RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+             SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+                 RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+             SuperscriptBox["\[Xi]", "2"], " ", 
+             RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], "R"]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox[
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["R", "7"], " ", "\[Eta]"}], "Ms"]]}]]}]}], 
+   "}"}]}], "\[IndentingNewLine]", 
+ RowBox[{"func", "[", 
+  RowBox[{"1", ",", "1"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Clear", "[", "func", "]"}]}], "Input",
+ CellChangeTimes->{{3.959391589460801*^9, 3.959391601649686*^9}, 
+   3.9593916466593094`*^9, {3.959394287924464*^9, 3.959394308475809*^9}, 
+   3.95939440982578*^9, {3.9593945529170027`*^9, 3.959394582555954*^9}, 
+   3.9593947601382127`*^9, 3.95939481480521*^9, 3.9593949260515547`*^9, 
+   3.9593950007682333`*^9, {3.9593953795845575`*^9, 3.959395393993182*^9}, 
+   3.959395652279125*^9, 3.9672669999070177`*^9, 3.96726706852967*^9, {
+   3.9672671222889595`*^9, 3.9672671336712847`*^9}, 3.967270998838915*^9, 
+   3.967787915963257*^9, 3.9677881334755363`*^9},
+ CellLabel->"In[42]:=",ExpressionUUID->"eaaaa975-48a3-4ff0-bc10-b3b9d671126c"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"6", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "4"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           "\[Kappa]"}], "-", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}]}], 
+         ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["\[Xi]", "2"], " ", 
+        RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "\[Xi]", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", "\[Kappa]"}],
+          "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["\[Xi]", "2"], " ", 
+          RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+     RowBox[{"2", " ", "\[Xi]"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[Xi]", "2"]}], ")"}], " ", "\[Rho]0"}], "-", 
+       RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+     RowBox[{
+      SuperscriptBox["A", "\[Prime]",
+       MultilineFunction->None], "[", "\[Xi]", "]"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["\[Xi]", "2"], " ", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{3.9593953953118596`*^9, 3.959395653000559*^9, 
+  3.967271032172179*^9, 3.967787917673056*^9, 3.9677881474823985`*^9},
+ CellLabel->"Out[43]=",ExpressionUUID->"1c6079a4-714d-4530-a7bf-9c116d96b475"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["CDS", "Chapter",
+ CellChangeTimes->{{3.9600005158217697`*^9, 
+  3.960000517761858*^9}},ExpressionUUID->"7126bc7b-e05f-446b-a3cd-\
+e7a90efb22e7"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["B", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"3", " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "-", 
+           RowBox[{"2", " ", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "r", "]"}], "+", 
+                RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}]}],
+           ")"}]}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["r", "2"], " ", "\[Rho]0"}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "r", "]"}], "+", 
+             RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["r", "2"], " ", 
+         RowBox[{"P", "[", "r", "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", "r", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", "\[Kappa]"}], 
+          "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "r", "]"}], "+", 
+               RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["r", "2"], " ", 
+           RowBox[{"P", "[", "r", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["A", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{"B", "[", "r", "]"}]}]]}], 
+      RowBox[{"2", " ", "r"}]]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["P", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     RowBox[{"-", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"\[Rho]0", "+", 
+          RowBox[{"P", "[", "r", "]"}]}], ")"}], " ", 
+        RowBox[{
+         SuperscriptBox["A", "\[Prime]",
+          MultilineFunction->None], "[", "r", "]"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["F", "\[Prime]",
+       MultilineFunction->None], "[", "r", "]"}], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{"A", "[", "r", "]"}]}]], " ", 
+       SqrtBox[
+        RowBox[{
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"B", "[", "r", "]"}]}]]}], ")"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "r", "]"}], "+", 
+              RowBox[{"B", "[", "r", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["r", "2"], " ", 
+          RowBox[{"P", "[", "r", "]"}]}]}]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox["\[Eta]"]}]]}]}], "}"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"B", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"B", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{"A", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"A", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{"P", "[", "r", "]"}], "\[Rule]", 
+      RowBox[{"P", "[", "\[Xi]", "]"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"B", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"B", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"A", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"A", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"P", "'"}], "[", "r", "]"}], "\[Rule]", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"F", "'"}], "[", "r", "]"}], "->", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], "/", "R"}]}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{"r", "\[Rule]", 
+     RowBox[{"R", " ", "\[Xi]"}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"%", "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"\[Rho]", "[", "r", "]"}], "\[Rule]", 
+       RowBox[{"\[Rho]", "[", "\[Xi]", "]"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "'"}], "[", "r", "]"}], "->", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["\[Rho]", "\[Prime]",
+          MultilineFunction->None], "[", "\[Xi]", "]"}], "/", "R"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "''"}], "[", "r", "]"}], "\[Rule]", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"\[Rho]", "''"}], "[", "\[Xi]", "]"}], "/", 
+        SuperscriptBox["R", "2"]}]}]}], "}"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"%", "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"\[Rho]", "[", "\[Xi]", "]"}], "\[Rule]", "\[Rho]0"}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "'"}], "[", "\[Xi]", "]"}], "\[Rule]", "0"}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"\[Rho]", "''"}], "[", "\[Xi]", "]"}], "\[Rule]", "0"}]}], 
+     "}"}]}], ";"}], "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"P", "[", "\[Xi]", "]"}], "\[Rule]", " ", 
+      RowBox[{
+       RowBox[{"P", "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], " ", ",", 
+     RowBox[{"\[Rho]0", "\[Rule]", " ", 
+      RowBox[{"\[Rho]0", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], ",", 
+     RowBox[{"\[Zeta]", "\[Rule]", 
+      RowBox[{"\[Zeta]", " ", 
+       RowBox[{
+        SuperscriptBox["R", "5"], "/", "Ms"}]}]}], ",", 
+     RowBox[{"\[Eta]", "\[Rule]", 
+      RowBox[{"\[Eta]", " ", 
+       RowBox[{
+        SuperscriptBox["R", "7"], "/", "Ms"}]}]}], ",", 
+     RowBox[{"Q", "->", 
+      RowBox[{"Q", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "4"]}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], "->", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"F", "'"}], "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}], ",", 
+     RowBox[{"\[Kappa]", "\[Rule]", 
+      RowBox[{"\[Kappa]", 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", "R"}], ")"}]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], "\[Rule]", " ", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"P", "'"}], "[", "\[Xi]", "]"}], 
+       RowBox[{"(", 
+        RowBox[{"Ms", "/", 
+         SuperscriptBox["R", "3"]}], ")"}]}]}]}], " ", "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"Collect", "[", 
+  RowBox[{"%", ",", 
+   RowBox[{"{", 
+    RowBox[{"\[Alpha]", ",", "\[Beta]"}], "}"}], ",", "Simplify"}], 
+  "]"}]}], "Input",
+ CellChangeTimes->{{3.9592046224996834`*^9, 3.9592047362119656`*^9}, {
+   3.9592270995932355`*^9, 3.9592271285257535`*^9}, {3.96000054935143*^9, 
+   3.960000571291388*^9}, {3.960000606471639*^9, 3.960000608991579*^9}, {
+   3.967267684659109*^9, 3.9672677025288363`*^9}, {3.967267735268187*^9, 
+   3.9672677665986433`*^9}, {3.9672678645371757`*^9, 
+   3.9672678870859995`*^9}, {3.9672680633513308`*^9, 
+   3.9672681198546214`*^9}, {3.967268164983221*^9, 3.967268170708331*^9}, {
+   3.9672682100144024`*^9, 3.9672682462706094`*^9}, {3.967268385364862*^9, 
+   3.9672683983456283`*^9}, {3.967268431030447*^9, 3.9672684984770164`*^9}, 
+   3.967787864240835*^9, 3.9677879003114367`*^9, 3.967788169409574*^9},
+ CellLabel->"In[45]:=",ExpressionUUID->"27509013-c76e-4eb6-90ff-427f7efc960d"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "\[Prime]",
+       MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"6", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "4"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           "\[Kappa]"}], "+", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", "\[Rho]0"}]}], ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["\[Xi]", "2"], " ", 
+        RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "R", " ", "\[Xi]", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", "\[Kappa]"}],
+          "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["\[Xi]", "2"], " ", 
+          RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "\[Prime]",
+       MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+     RowBox[{"2", " ", "R", " ", "\[Xi]"}]]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"Ms", " ", 
+      RowBox[{
+       SuperscriptBox["P", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+     SuperscriptBox["R", "4"]], "\[Rule]", 
+    RowBox[{"-", 
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{"(", 
+        RowBox[{"\[Rho]0", "+", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]]}]}], ",", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"Ms", " ", 
+      RowBox[{
+       SuperscriptBox["F", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+     SuperscriptBox["R", "4"]], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+      SqrtBox[
+       FractionBox[
+        RowBox[{"Ms", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+           RowBox[{
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+            SuperscriptBox["\[Xi]", "2"], " ", 
+            RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], "R"]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox[
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["R", "7"], " ", "\[Eta]"}], "Ms"]]}]]}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{
+  3.9600006207492776`*^9, 3.967267706588576*^9, 3.967267774971979*^9, {
+   3.967267866107472*^9, 3.967267887997175*^9}, 3.9672680654482408`*^9, {
+   3.967268102327323*^9, 3.9672681228914104`*^9}, 3.9672681737743483`*^9, {
+   3.9672682205214396`*^9, 3.967268247494043*^9}, 3.967268401475692*^9, 
+   3.967268432659787*^9, 3.967268499829912*^9, 3.967787922375273*^9, 
+   3.9677881724655676`*^9},
+ CellLabel->"Out[51]=",ExpressionUUID->"9f826703-4c4e-42c4-912b-1d252a191102"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"func", "[", 
+   RowBox[{"R_", ",", "Ms_"}], "]"}], ":=", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"6", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            RowBox[{"-", "4"}], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            "\[Kappa]"}], "+", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{"1", "+", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+            SuperscriptBox["\[Xi]", "2"], " ", "\[Rho]0"}]}], ")"}]}], "+", 
+        RowBox[{"6", " ", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["\[Xi]", "2"], " ", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"2", " ", "R", " ", "\[Xi]", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "6"}], " ", 
+           SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+           "\[Kappa]"}], "+", 
+          RowBox[{
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", 
+           RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "\[Prime]",
+        MultilineFunction->None], "[", "\[Xi]", "]"}], "R"], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", 
+         RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+      RowBox[{"2", " ", "R", " ", "\[Xi]"}]]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{
+        SuperscriptBox["P", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]], "\[Rule]", 
+     RowBox[{"-", 
+      FractionBox[
+       RowBox[{"Ms", " ", 
+        RowBox[{"(", 
+         RowBox[{"\[Rho]0", "+", 
+          RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+        RowBox[{
+         SuperscriptBox["A", "\[Prime]",
+          MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+       SuperscriptBox["R", "4"]]}]}], ",", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"Ms", " ", 
+       RowBox[{
+        SuperscriptBox["F", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], 
+      SuperscriptBox["R", "4"]], "\[Rule]", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", 
+         RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+       SqrtBox[
+        FractionBox[
+         RowBox[{"Ms", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"2", " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"-", "1"}], "+", 
+               SuperscriptBox["\[ExponentialE]", 
+                RowBox[{"2", " ", 
+                 RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+             SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+                 RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+             SuperscriptBox["\[Xi]", "2"], " ", 
+             RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], "R"]]}], 
+      RowBox[{
+       SqrtBox["2"], " ", 
+       SqrtBox[
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["R", "7"], " ", "\[Eta]"}], "Ms"]]}]]}]}], 
+   "}"}]}], "\[IndentingNewLine]", 
+ RowBox[{"func", "[", 
+  RowBox[{"1", ",", "1"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Clear", "[", "func", "]"}]}], "Input",
+ CellChangeTimes->{{3.959391589460801*^9, 3.959391601649686*^9}, 
+   3.9593916466593094`*^9, {3.959394287924464*^9, 3.959394308475809*^9}, 
+   3.95939440982578*^9, {3.9593945529170027`*^9, 3.959394582555954*^9}, 
+   3.9593947601382127`*^9, 3.95939481480521*^9, 3.9593949260515547`*^9, 
+   3.9593950007682333`*^9, {3.9593953795845575`*^9, 3.959395393993182*^9}, 
+   3.959395652279125*^9, 3.960000686401307*^9, 3.9672679342153907`*^9, 
+   3.9672709382774754`*^9, 3.9677879317678294`*^9, 3.967788184677187*^9},
+ CellLabel->"In[52]:=",ExpressionUUID->"ebca82b9-8540-43e4-a27f-12ab69e94e8a"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["B", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"6", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+        SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "4"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           "\[Kappa]"}], "+", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+           SuperscriptBox["\[Xi]", "2"], " ", "\[Rho]0"}]}], ")"}]}], "+", 
+       RowBox[{"6", " ", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+            RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+        SuperscriptBox["\[Xi]", "2"], " ", 
+        RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"2", " ", "\[Xi]", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "6"}], " ", 
+          SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", "\[Kappa]"}],
+          "+", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+              RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+          SuperscriptBox["\[Xi]", "2"], " ", 
+          RowBox[{"P", "[", "\[Xi]", "]"}]}]}], ")"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"2", " ", 
+        RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], 
+     RowBox[{"2", " ", "\[Xi]"}]]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["P", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    RowBox[{"-", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"\[Rho]0", "+", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}], ")"}], " ", 
+       RowBox[{
+        SuperscriptBox["A", "\[Prime]",
+         MultilineFunction->None], "[", "\[Xi]", "]"}]}], ")"}]}]}], ",", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["F", "\[Prime]",
+      MultilineFunction->None], "[", "\[Xi]", "]"}], "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{"-", 
+        RowBox[{"A", "[", "\[Xi]", "]"}]}]], " ", 
+      SqrtBox[
+       RowBox[{
+        RowBox[{"2", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"2", " ", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}]]}], ")"}], " ", 
+         SuperscriptBox["Q", "2"], " ", "\[Eta]"}], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"A", "[", "\[Xi]", "]"}], "+", 
+             RowBox[{"B", "[", "\[Xi]", "]"}]}], ")"}]}]], " ", 
+         SuperscriptBox["\[Xi]", "2"], " ", 
+         RowBox[{"P", "[", "\[Xi]", "]"}]}]}]]}], 
+     RowBox[{
+      SqrtBox["2"], " ", 
+      SqrtBox["\[Eta]"]}]]}]}], "}"}]], "Output",
+ CellChangeTimes->{3.960000689882879*^9, 3.9672679365191975`*^9, 
+  3.9672709403345065`*^9, 3.967787932843704*^9, 3.967788185992385*^9},
+ CellLabel->"Out[53]=",ExpressionUUID->"5d9f9241-9cac-4432-b94a-7fd713a92b08"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+Evaluator->"Local",
+WindowSize->{718.5, 735.},
+WindowMargins->{{-5.25, Automatic}, {Automatic, 0}},
+Magnification:>1.25 Inherited,
+FrontEndVersion->"13.1 for Microsoft Windows (64-bit) (June 16, 2022)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"37b9aa6f-2448-4a69-bf51-330a25a5d4a1"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 378, 6, 199, "Title",ExpressionUUID->"3b635fd6-1833-4530-871d-08d8ccb82374"],
+Cell[961, 30, 585, 14, 115, "Input",ExpressionUUID->"01d474e3-267c-4ac5-86ea-9e02db894e49"],
+Cell[CellGroupData[{
+Cell[1571, 48, 165, 3, 80, "Subchapter",ExpressionUUID->"3570b690-eaf8-44eb-b634-d974b6065ff7"],
+Cell[CellGroupData[{
+Cell[1761, 55, 18178, 563, 280, "Input",ExpressionUUID->"cf4cede4-2157-4bfb-b930-57513587efb2"],
+Cell[19942, 620, 4528, 133, 213, "Output",ExpressionUUID->"634d1601-1016-4306-b120-a4248ba2412d"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[24519, 759, 165, 3, 80, "Subchapter",ExpressionUUID->"e02fc085-103c-4e30-8439-68a163682168"],
+Cell[CellGroupData[{
+Cell[24709, 766, 18632, 577, 280, "Input",ExpressionUUID->"997178b8-2953-451a-9111-35fd5556950d"],
+Cell[43344, 1345, 4599, 135, 213, "Output",ExpressionUUID->"3a12b321-af85-4ac3-aefc-385270cdbdcd"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[47992, 1486, 172, 3, 80, "Subchapter",ExpressionUUID->"669e2d35-1b7a-4ae5-9bbc-4cc39b1e8bfb"],
+Cell[CellGroupData[{
+Cell[48189, 1493, 6012, 169, 303, "Input",ExpressionUUID->"f6a36df2-71c4-498c-960c-11e14cae9aa6"],
+Cell[54204, 1664, 4529, 132, 259, "Output",ExpressionUUID->"55a6b742-da26-44c1-adca-c2a452cad104"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[58782, 1802, 158, 3, 80, "Subchapter",ExpressionUUID->"002f3d88-c8fb-42ca-83d3-dd587a278e48"],
+Cell[CellGroupData[{
+Cell[58965, 1809, 6864, 193, 335, "Input",ExpressionUUID->"2566a179-4711-46f1-93e3-312a3c7b42e5"],
+Cell[65832, 2004, 4969, 143, 265, "Output",ExpressionUUID->"b563ffaf-391c-4f83-9c9f-5afbc5acdada"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[70862, 2154, 207, 4, 122, "Title",ExpressionUUID->"fc6320af-30d8-42d8-a998-cc5a84e9ec0e"],
+Cell[CellGroupData[{
+Cell[71094, 2162, 159, 3, 85, "Chapter",ExpressionUUID->"3c5ea03c-c5d4-4add-8413-ea1f2c291b32"],
+Cell[CellGroupData[{
+Cell[71278, 2169, 10965, 314, 649, "Input",ExpressionUUID->"985b1087-c9ef-4047-8c98-fec833cd516f"],
+Cell[82246, 2485, 5826, 164, 299, "Output",ExpressionUUID->"9f5368c0-15c9-473c-af70-a8a4f16964eb"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[88109, 2654, 6287, 170, 426, "Input",ExpressionUUID->"eaaaa975-48a3-4ff0-bc10-b3b9d671126c"],
+Cell[94399, 2826, 4943, 141, 244, "Output",ExpressionUUID->"1c6079a4-714d-4530-a7bf-9c116d96b475"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[99391, 2973, 150, 3, 85, "Chapter",ExpressionUUID->"7126bc7b-e05f-446b-a3cd-e7a90efb22e7"],
+Cell[CellGroupData[{
+Cell[99566, 2980, 9567, 278, 532, "Input",ExpressionUUID->"27509013-c76e-4eb6-90ff-427f7efc960d"],
+Cell[109136, 3260, 5482, 154, 296, "Output",ExpressionUUID->"9f826703-4c4e-42c4-912b-1d252a191102"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[114655, 3419, 5949, 160, 422, "Input",ExpressionUUID->"ebca82b9-8540-43e4-a27f-12ab69e94e8a"],
+Cell[120607, 3581, 4701, 133, 244, "Output",ExpressionUUID->"5d9f9241-9cac-4432-b94a-7fd713a92b08"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
